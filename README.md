@@ -1,4 +1,4 @@
-# configtransformer
+# config-to-secrets-converter
 
 A small utility to transform .NET `appsettings.json` into:
 
