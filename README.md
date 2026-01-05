@@ -49,7 +49,3 @@ python dotnettransform.py path/to/appsettings.json --force
 ## Contributing
 
 - Feel free to open issues or pull requests to improve functionality or add features.
-
-## License
-
-This repo does not include a license file by default. If you intend to make the project public, consider adding a license (e.g., MIT) to the repository.
