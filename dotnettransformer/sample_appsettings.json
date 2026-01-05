@@ -1,0 +1,15 @@
+{
+  "Logging": {
+    "Level": "Information",
+    "Providers": {
+      "Console": true,
+      "Debug": false
+    }
+  },
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=localhost;Database=test;"
+  },
+  "FeatureFlags": {
+    "NewUI": true
+  }
+}
